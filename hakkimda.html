@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hakkımda | Deniz</title>
+<link rel="stylesheet" href="style.css">
+<!-- 11. hafta: jQuery bağlantısını buraya ekleyin. --><script src="https://code.jquery.com/jquery-3.1.7.min.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">deniz<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html" class="aktif" aria-current="page">Hakkımda</a>
+<a href="projeler.html">Projeler</a>
+<a href="beceriler.html">Beceriler</a>
+<a href="program.html">Program</a>
+<a href="not.html">Not Hesaplama</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">DENİZ / PORTFOLYO</p>
+<h1>Hakkımda</h1>
+</section>
+<section class="iki-sutun">
+<article class="panel">
+<h2>Ben kimim?</h2>
+<p>Merhaba, ben Deniz. Web tasarımı öğrenen bir öğrenciyim. Sade ve kullanıcı dostu siteler tasarlamayı seviyorum.</p>
+<img src="gorsel.svg" alt="Kod ve tarayıcı çizimi" style="width:100%;max-width:420px">
+<h3>İlgi alanlarım</h3>
+<ul><li>Web tasarımı</li><li>Fotoğraf ve renk</li><li>Teknoloji</li>
+</ul>
+<p><em>Hedefim:</em> <strong>erişilebilir</strong> web siteleri geliştirmek.</p>
+</article>
+<article class="panel">
+<p class="etiket">06 / MERAK EDİLENLER</p>
+<h2>Hakkımda daha fazla</h2>
+<button aria-expanded="true" id="detayBtn">Detayı aç / kapat</button>
+<p id="detay">Web tasarımı, görsel iletişim ve kullanıcı deneyimi alanlarına ilgi duyuyorum.</p>
+<button id="vurguBtn">Bilgiyi vurgula</button>
+<p class="soluk">Bu bölüm jQuery ile etkileşim kazanacak.</p>
+</article>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Deniz • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="script.js">
+</script>
+<script src="hakkimda.js">
+</script>
+</body>
+</html>

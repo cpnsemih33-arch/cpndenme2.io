@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İletişim | Deniz</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">deniz<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html">Hakkımda</a>
+<a href="projeler.html">Projeler</a>
+<a href="beceriler.html">Beceriler</a>
+<a href="program.html">Program</a>
+<a href="not.html">Not Hesaplama</a>
+<a href="iletisim.html" class="aktif" aria-current="page">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">DENİZ / PORTFOLYO</p>
+<h1>İletişim</h1>
+</section>
+<section>
+<article class="panel">
+<p class="etiket">05 / İLETİŞİM</p>
+<h2>Bir mesaj bırak</h2>
+<form id="iletisimForm">
+<label for="ad">Adınız</label>
+<input id="ad" name="ad" required=""/>
+<label for="eposta">E-posta</label>
+<input id="eposta" name="eposta" required="" type="email"/>
+<label for="mesaj">Mesajınız</label><textarea id="mesaj" required="" rows="4"></textarea>
+<button ="" type="submit">Mesajı kontrol et</button>
+</form>
+<p aria-live="polite" id="mesajSonuc">
+</p>
+</article>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Deniz • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="script.js">
+</script>
+<script src="iletisim.js">
+</script>
+</body>
+</html>

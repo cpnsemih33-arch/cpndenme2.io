@@ -1,0 +1,2 @@
+ZIP dosyasını tamamen ayıklayın. index.html dosyasını tarayıcıda açın. Kodları Not Defteri ile düzenleyin. HTML, CSS, JS ve fotograflar klasörünü birlikte tutun. jQuery internet bağlantısı gerektirir. Form gerçek mesaj göndermez. Not hesaplama örnektir.
+Bu sürümde JS görevleri hazır yorumlar halinde; tam sürümdeki kodları sırasıyla ekleyin. hakkimda.html içine jQuery bağlantısını ekleyin, iletisim.html içindeki submit butonunun disabled özelliğini kaldırın.

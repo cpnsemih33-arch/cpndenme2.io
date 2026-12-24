@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Not Hesaplama | Deniz</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site-header">
+<div class="ust">
+<a class="logo" href="index.html">deniz<span>.</span>
+</a>
+<nav class="ana-menu">
+<a href="index.html">Ana Sayfa</a>
+<a href="hakkimda.html">Hakkımda</a>
+<a href="projeler.html">Projeler</a>
+<a href="beceriler.html">Beceriler</a>
+<a href="program.html">Program</a>
+<a href="not.html" class="aktif" aria-current="page">Not Hesaplama</a>
+<a href="iletisim.html">İletişim</a>
+</nav>
+<button id="temaBtn">Tema değiştir</button>
+</div>
+</header>
+<main>
+<section class="sayfa-baslik">
+<p class="etiket">DENİZ / PORTFOLYO</p>
+<h1>Not Hesaplama</h1>
+</section>
+<section>
+<article class="panel">
+<p class="etiket">03 / HEDEF</p>
+<h2>Not hesaplayıcı</h2>
+<p>Ara sınav %40, final %60 (örnek hesaplama).</p>
+<label for="ara">Ara sınav notu</label>
+<input id="ara" max="100" min="0" placeholder="0–100" type="number"/>
+<label for="finalNot">Final notu</label>
+<input id="finalNot" max="100" min="0" placeholder="0–100" type="number"/>
+<button id="hesapBtn">Hesapla</button>
+<p aria-live="polite" id="notSonuc">Sonuç burada görünecek.</p>
+</article>
+</section>
+</main>
+<footer class="site-altbilgi">© 2026 Deniz • HTML, CSS ve JavaScript ile tasarlandı.</footer>
+<script src="script.js">
+</script>
+<script src="not.js">
+</script>
+</body>
+</html>

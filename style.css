@@ -1,0 +1,58 @@
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #172d35; background: #f5f4ee; line-height: 1.65; }
+.site-header { background: #143d39; color: white; padding: 16px 5%; }
+.ust { max-width: 1100px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.logo { font-size: 30px; font-weight: bold; color: white; text-decoration: none; }
+.logo span { color: #ffc778; }
+.ana-menu a { color: white; text-decoration: none; display: inline-block; margin: 6px 12px; }
+.ana-menu a:hover { text-decoration: underline; }
+main { width: 90%; max-width: 1100px; margin: auto; }
+section { margin: 48px 0; }
+.hero { display: flex; align-items: center; gap: 40px; padding: 28px 0; }
+.hero > div { flex: 1; }
+.hero img { width: 43%; border-radius: 24px; }
+h1 { font-size: clamp(40px, 6vw, 76px); line-height: 1.05; margin: 12px 0; letter-spacing: -2px; }
+h1 span { color: #247668; }
+h2 { font-size: 30px; line-height: 1.2; margin: 8px 0 20px; }
+.etiket { color: #247668; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+.giris { font-size: 19px; }
+.soluk { color: #52666a; font-size: 14px; }
+button, .buton { display: inline-block; background: #247668; color: white; border: 0; border-radius: 8px; padding: 11px 17px; text-decoration: none; font: inherit; cursor: pointer; margin: 6px 0; }
+button:hover, .buton:hover { background: #16564c; }
+.site-header button { background: #ffc778; color: #143d39; }
+.istatistik { display: flex; background: #143d39; color: white; border-radius: 18px; padding: 22px; justify-content: space-around; text-align: center; gap: 10px; }
+.istatistik strong { display: block; font-size: 35px; color: #ffc778; }
+.proje-grid, .iki-sutun { display: flex; gap: 22px; }
+.kart, .panel { background: white; border: 1px solid #dce3dd; border-radius: 18px; overflow: hidden; box-shadow: 0 6px 22px #143d3910; flex: 1; min-width: 0; }
+.kart-icerik, .panel { padding: 25px; }
+.kapak { height: 150px; display: flex; align-items: center; justify-content: center; font-size: 48px; font-weight: bold; }
+.k1 { background: #c9e4d8; color: #145c50; } .k2 { background: #f9d9ab; color: #75451e; } .k3 { background: #d9d9f3; color: #514b89; }
+.rozet { background: #e7f0eb; color: #145c50; padding: 4px 10px; border-radius: 20px; font-size: 12px; }
+label { display: block; font-weight: bold; margin-top: 12px; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #aebfba; border-radius: 8px; font: inherit; background: white; color: #172d35; }
+.satir { display: flex; gap: 10px; align-items: center; }
+.tablo { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { border: 1px solid #cbdad4; padding: 12px; } th { background: #e7f0eb; } caption { text-align: left; margin-bottom: 8px; }
+.site-altbilgi { text-align: center; background: #143d39; color: white; padding: 24px; }
+.vurgu { background: #ffc778; color: #172d35; padding: 12px; border-radius: 8px; }
+.koyu { background: #122b2b; color: #edf5ef; } .koyu .kart, .koyu .panel { background: #203e3d; border-color: #496560; } .koyu .etiket, .koyu .soluk, .koyu h1 span { color: #a6e1c9; } .koyu th { background: #355a53; }
+@media (max-width: 700px) { .hero, .proje-grid, .iki-sutun { flex-direction: column; } .hero img { width: 100%; } .ana-menu a { margin: 5px; } .istatistik strong { font-size: 25px; } .istatistik { font-size: 13px; } section { margin: 32px 0; } }
+
+/* Çok sayfalı düzen */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.ana-menu a.aktif { color: #ffc778; border-bottom: 2px solid #ffc778; }
+.sayfa-baslik { margin-bottom: 24px; }
+.sayfa-baslik h1 { font-size: clamp(36px, 5vw, 58px); }
+.hizli-link { display: block; color: inherit; text-decoration: none; }
+.hizli-link:hover { border-color: #247668; }
+
+/* Görseller, renk, tipografi ve responsive galeri */
+.foto-kart { margin: 0; }
+.foto-kart img { display: block; width: 100%; height: 240px; object-fit: cover; }
+.foto-kart figcaption { padding: 16px; }
+.foto-kart a { color: inherit; text-decoration: underline; }
+mark { background-color: #ffc778; color: #172d35; }
+@media (max-width: 700px) { .foto-kart img { height: auto; } }
